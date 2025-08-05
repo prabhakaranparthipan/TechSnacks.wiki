@@ -5,4 +5,4 @@
 
 ## 📘 Guides
 * Authentication & Authorization
-   - [Oauth2.0](Oauth2.0)
+   - [OAuth-2.0](OAuth-2.0)
